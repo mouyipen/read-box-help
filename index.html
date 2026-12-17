@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>使用帮助 · Read Box · 稍后阅读</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+  <b>Read Box · 稍后阅读</b>
+  <nav aria-label="站点">
+    <a href="index.html" aria-current="page">使用帮助</a>
+    <a href="privacy.html">隐私政策</a>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <small>Read Box · 稍后阅读 · 0.5.3</small>
+    <h1>使用帮助</h1>
+    <p>先把网页存下来，想读时再回来。无需注册，也可以跳过阅读计划。</p>
+  </div>
+  <aside>
+    <nav aria-label="本页目录">
+      <a href="#save">第一次保存</a>
+      <a href="#find">找回一篇文章</a>
+      <a href="#backup">备份与换机</a>
+      <a href="#blog">添加或停止订阅</a>
+      <a href="#access">关闭悬浮球与撤回授权</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">问题反馈与隐私请求</a>
+    </nav>
+  </aside>
+  <article>
+    <section id="save">
+      <h2>第一次保存</h2>
+      <ol><li>打开想读的普通网页。在 Chrome 工具栏的扩展程序菜单中找到 Read Box，点击图钉，方便下次打开。</li><li>点击 Read Box 图标，把标题改成容易记住的名字，比如「苏州周末徒步」。也可以保留原标题，跳过时间选择。</li><li>点击「加入阅读清单」。看到「已加入阅读清单」后，就可以关掉原网页。弹窗会自动收起。</li></ol>
+      <p>收藏只保存链接和相关信息。请避开含密码、访问令牌或私人分享凭据的网址。</p>
+    </section>
+    <section id="find">
+      <h2>找回一篇文章</h2>
+      <p>在另一个标签页点击 Read Box 图标，点「打开清单」。新标签页也可以直接点这个按钮。进入「阅读清单」，选择「全部」，搜索标题里的「苏州」或网站来源，点文章标题打开原文。</p>
+      <p>找不到时，先清除搜索和筛选，再看看「Mark住了」。如果整个清单都空了，检查是否换了 Chrome 用户、设备或扩展版本。<strong>先保留原来的安装和数据，别卸载重装。</strong></p>
+    </section>
+    <section id="backup">
+      <h2>备份与换机</h2>
+      <p><strong>导入会覆盖原数据，两份清单不会自动合并。</strong> 如果两边都存过文章，先分别导出，保留两份文件，决定保留哪一份后再导入。</p>
+      <ol><li>在原设备打开阅读台，展开侧栏底部「本地数据」，点击「导出备份」。首次导出会生成恢复码。请把恢复码保存到密码管理器，与 .rbox 文件分开保管。通常可在「本地数据」中查看恢复码。若提示本机空间不足、无法记住恢复码，这次的码只能靠你另存，下次导出会生成新码。换版本时可先停用旧扩展，暂时保留安装。</li><li>在新设备或新版的空清单中打开「本地数据」→「导入备份」。选择可信的 .rbox 文件，按提示粘贴恢复码。使用相同恢复码时会自动验证。也能导入旧版明文 JSON。核对日期和数量，确认可以替换后再点「覆盖并导入」。</li><li>核对阅读清单、Mark住了、计划、成就和 Blog，确认无误再考虑卸载旧版。按需重新授权网站，重新设置悬浮球和个人背景。</li></ol>
+      <p>旧版本无法导入加密文件。若原安装和恢复码都已丢失，发布者无法找回备份。切勿分享恢复码、备份或含有恢复码的截图。<a href="privacy.html#files">查看备份包含和遗漏的内容</a>。</p>
+    </section>
+    <section id="blog">
+      <h2>添加或停止订阅</h2>
+      <p>在「关注 Blog」或「必看 Blog」输入网站首页，点「加入关注」或「加入必看」。允许访问后，扩展会查找公开的 RSS/Atom。拒绝后站点仍保留，可稍后授权。普通收藏不受影响。</p>
+      <p>显示「需要填写 RSS」时，向网站确认可直接访问的最终订阅地址并手动填写。优先选 HTTPS。HTTP 直连是明文传输。检查不会跟随跳转，也不会从 HTTPS 首页自动选用 HTTP 源。请勿填写私人订阅链接。</p>
+      <p>可点「立即检查全部 Blog」。Chrome 运行时，符合条件的订阅默认每 4 小时自动检查，休眠会顺延。自动发现其他来源时，即使浏览器已有权限，也会请你确认。取消后可点「授权 Feed 来源」继续。导入的跨站订阅也需要重新确认。<a href="privacy.html#network">了解后台请求</a>。</p>
+      <p>要停止后续检查，在对应站点选择「移除网站」并按提示确认。这也会删除备注和更新记录，已经另存到清单的文章会保留。</p>
+    </section>
+    <section id="access">
+      <h2>关闭悬浮球与撤回授权</h2>
+      <p>工具栏弹窗中展开「网页悬浮球」，可选「指定网站」「所有网站」或「关闭」。建议先选指定网站。即使没有收藏，启用范围内的页面标题和网址也会用于本机匹配。</p>
+      <p>关闭显示、在本站隐藏或移除 Blog 后，Chrome 的授权仍可能保留。要撤回，打开 Chrome 的「扩展程序」→「管理扩展程序」→ Read Box「详情」，在网站访问权限中改为点击时才允许，或改为仅限特定网站并移除相应条目。刷新已打开的页面。</p>
+      <p>首页和订阅源可能在不同域名，请分别检查。两个功能共用网站权限，撤权后相应的悬浮球或自动检查可能停止。</p>
+    </section>
+    <section id="faq">
+      <h2>常见问题</h2>
+      <details><summary>空间不足怎么办？</summary><p>请保留未收藏的原网页。在「本地数据」查看用量，先导出备份并另存恢复码，确认文件已下载，再移出不需要的收藏或移除不再跟进的 Blog。移除 Blog 也会删除它的备注和更新记录。完成后回原页重新收藏。</p></details>
+      <details><summary>为什么有些页面不能收藏？</summary><p>Chrome 内部页和网上应用店等页面有限制。请到普通网页再试。即使当前页无法收藏，仍可用弹窗右上角的入口打开清单。</p></details>
+      <details><summary>显示「已过期」，还能读吗？</summary><p>过期指计划时间已过。你可以改期、清除计划或直接阅读。Read Box 没有保存原文全文，如果网站删除文章或要求登录，需要联系原网站或先登录。</p></details>
+      <details><summary>登录 Chrome 后为什么没有同步？</summary><p>清单只保存在当前 Chrome 用户配置中。换设备请从原设备导出备份。卸载会清除扩展本机数据，发布者没有云端副本可以恢复。</p></details>
+      <details><summary>读取或导入失败怎么办？</summary><p>保留原文件和原安装。读取失败时先重试，仍失败请停止覆盖。备份内容上限为 20 MiB（不含加密文件头和校验信息），格式检查通过后也可能因存储空间不足写入失败。请记录提示文字并联系支持。</p></details>
+      <details><summary>阅读复盘会把内容发给 AI 吗？</summary><p>扩展只在本机生成提示词。建议先在「阅读成就」点「预览并删改」，检查个人背景、标题和链接。复制后由你决定是否粘贴给其他服务。</p></details>
+    </section>
+    <section id="contact">
+      <h2>问题反馈与隐私请求</h2>
+      <p>点击阅读台的「意见反馈」，选择「遇到问题」或「产品建议」。遇到问题时可勾选并预览诊断信息。点「打开邮件草稿」会把草稿交给邮件应用，请核对后自行发送。如果没有打开邮件应用，请复制草稿，发至 <a href="mailto:dere_sia@163.com">dere_sia@163.com</a>。截图请遮住个人信息。<strong>请勿发送备份、私人网址、密码或令牌。</strong></p>
+      <p>如需删除反馈邮件，请从原邮箱提供来信日期和主题。<a href="privacy.html#contact">查看联系渠道和来件处理说明</a>。</p>
+    </section>
+  </article>
+</main>
+<footer>发布者 dere · Read Box <a href="#top">返回顶部 ↑</a></footer>
+</body>
+</html>
+
